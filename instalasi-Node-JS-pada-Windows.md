@@ -5,23 +5,16 @@ Adapun kelebihan dari Node Js antara lain:
 
   1.Node.js menggunakan bahasa pemrograman JavaScript yang diklaim sebagai bahasa pemrograman yang paling 
     populer dan banyak dikenal oleh masyarakat luas
-
   2.Node.js mampu menangani ribuan koneksi bersamaan dengan penggunaan resource minimum untuk setiap 
     prosesnya.
-
   3.Node.js sangat diandalkan terutama untuk membuat aplikasi real-time.
-
   4.Node.js adalah project open source, sehingga siapapun dapat melihat struktur kode dan juga dapat 
     berkontribusi untuk pengembangannya.
-
   5.Penggunaan JavaScript di sisi server dan juga client meminimalisir ketidakcocokan antar dua sisi 
     lingkungan pemrograman, seperti terkait komunikasi data yang mana menggunakan struktur JSON yang sama 
-    di kedua sisi, validasi form yang sama yang   dapat dijalankan di sisi server dan client, dan 
-    sebagainya.
-
+    di kedua sisi, validasi form yang sama yang   dapat dijalankan di sisi server dan client,dan sebagainya.
   6.Database NoSQL seperti MongoDB dan CouchDB mendukung langsung Javascript sehingga interfacing dengan 
     database ini akan jauh lebih mudah. 
-
   7. Node.js memakai V8 yang selalu mengikuti perkembangan standar ECMAScript (nama standar resmi dari 
      JavaScript, Namun JavaScript yang lebih dikenal dalam implementasinya), sehingga tidak perlu ada 
      kekhawatiran bahwa browser tidak mendukung fitur-fitur di Node.js.
