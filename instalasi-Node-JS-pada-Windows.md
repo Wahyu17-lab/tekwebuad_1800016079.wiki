@@ -18,11 +18,16 @@ Kelebihan Memakai Node.js
   7. Node.js memakai V8 yang selalu mengikuti perkembangan standar ECMAScript (nama standar resmi dari 
      JavaScript, Namun JavaScript yang lebih dikenal dalam implementasinya), sehingga tidak perlu ada 
      kekhawatiran bahwa browser tidak mendukung fitur-fitur di Node.js.
+
 - Ekosistem sistem operasi pada perangkat
-Ekosistem sistem operasi pada perangkat yang saya gunakan adalah windows 10 .untuk systemnya sendiri menggunakan processor Intel(R) core(TM) i7-9750H CPU@2.60GHz 2.60GHz. Untuk installed RAM 8.00 GB(7.85 GB usable). System type 64-bit operating system x64-based processor
+Ekosistem sistem operasi pada perangkat yang saya gunakan adalah windows 10 .untuk systemnya sendiri menggunakan processor Intel(R) core(TM) i7-9750H CPU@2.60GHz 2.60GHz. Untuk installed RAM 8.00 GB(7.85 GB usable). System type 64-bit operating system x64-based processor.
+
 -langkah langkah install node js pada sistem operasi windows 
 1. Download Node.JS Installer for windows pada website resminya di https://nodejs.org
 2. setelah berhasil di download . jalankan file msi nya
 3. kemudian ikuti petunjuk dan user agreement . dan tunggu sampai installasi selesai.
 4. kemudian restart computer agar node js terinstall dengan sempurna.
 Node Js yang di install versi 12.6.1 
+
+- screenshoot
+![mnode](https://user-images.githubusercontent.com/62318181/76924745-e53fb080-6909-11ea-96ee-011f0c01045d.JPG)
