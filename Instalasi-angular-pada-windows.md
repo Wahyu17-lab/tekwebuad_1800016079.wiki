@@ -27,6 +27,9 @@ Adapun langkah langkah instalasinya sebagai berikut:
    ![7 1](https://user-images.githubusercontent.com/62318181/77839592-51db6a80-71a8-11ea-8adf-4cf854aa677e.JPG)
 8. setelah itu jangan lupa folder projek yang kita buat diupload ke rpository kita dengan perintah seperti dibawah 
    berikut:
+   ![88](https://user-images.githubusercontent.com/62318181/77845523-bf53bf00-71d9-11ea-9b14-13f50470d57d.JPG)
+9. setelah itu kita cek dirpepository kita
+   
 
 
    
