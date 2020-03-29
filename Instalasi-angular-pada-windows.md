@@ -14,6 +14,7 @@ Adapun langkah langkah instalasinya sebagai berikut:
 3. Jika setelah di cek belum ada , lakukan instalasi dengan cara masuk cmd kemudian masukkan perintah 
    npm – install –g@angular/cli.
    ![fix1](https://user-images.githubusercontent.com/62318181/77839345-f27c5b00-71a5-11ea-92f3-e0f97ac511a5.JPG)
-4. 
+4. Ketika sudah terinstall, cek versi Angular CLI yang sudah di install dengan perintah ng --version pada cmd
+   
 
 
