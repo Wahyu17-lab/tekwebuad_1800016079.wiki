@@ -21,6 +21,10 @@ Adapun langkah langkah instalasinya sebagai berikut:
    ![5 2](https://user-images.githubusercontent.com/62318181/77839460-1ab88980-71a7-11ea-8385-904921017e93.JPG)
 6. Untuk melihat folder yang sudah dibuat pertama masuk ke dalam folder dengan perintah cd tekweb1800016079, kemudian 
    perintah ng serve.
+   ![6 1](https://user-images.githubusercontent.com/62318181/77839539-ded1f400-71a7-11ea-80b0-a8cfa13e9aaa.JPG)
+7. Setelah semuanya selesai semua, selanjutnya kita membuka Browser dengan menulis http://localhost:4200/ maka tampilannya 
+   akan seperti di bawah ini.
+
    
    
 
