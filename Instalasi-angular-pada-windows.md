@@ -15,6 +15,9 @@ Adapun langkah langkah instalasinya sebagai berikut:
    npm – install –g@angular/cli.
    ![fix1](https://user-images.githubusercontent.com/62318181/77839345-f27c5b00-71a5-11ea-92f3-e0f97ac511a5.JPG)
 4. Ketika sudah terinstall, cek versi Angular CLI yang sudah di install dengan perintah ng --version pada cmd
+   ![p2](https://user-images.githubusercontent.com/62318181/77839394-7e8e8280-71a6-11ea-886d-e358214ba19d.JPG)
+5. Lalu kita membuat sebuah folder/ projek nama tekweb1800016079, dengan perintah ng new tekweb1800016079.
+
    
 
 
