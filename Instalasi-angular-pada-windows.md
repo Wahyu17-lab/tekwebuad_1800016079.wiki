@@ -11,5 +11,6 @@ Adapun langkah langkah instalasinya sebagai berikut:
 
      
    ![p2](https://user-images.githubusercontent.com/62318181/77839246-43d81a80-71a5-11ea-9439-ca9bc33d9fe7.JPG)
+3. Jika setelah di cek belum ada , lakukan instalasi dengan cara masuk cmd kemudian masukkan perintah npm – install –g@angular/cli.
 
 
