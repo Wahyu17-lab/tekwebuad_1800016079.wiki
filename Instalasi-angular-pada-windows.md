@@ -25,6 +25,8 @@ Adapun langkah langkah instalasinya sebagai berikut:
 7. Setelah semuanya selesai semua, selanjutnya kita membuka Browser dengan menulis http://localhost:4200/ maka tampilannya 
    akan seperti di bawah ini.
    ![7 1](https://user-images.githubusercontent.com/62318181/77839592-51db6a80-71a8-11ea-8adf-4cf854aa677e.JPG)
+8. setelah itu jangan lupa folder projek yang kita buat diupload ke rpository kita dengan perintah seperti dibawah 
+   berikut:
 
 
    
