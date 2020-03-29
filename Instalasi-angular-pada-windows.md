@@ -24,6 +24,8 @@ Adapun langkah langkah instalasinya sebagai berikut:
    ![6 1](https://user-images.githubusercontent.com/62318181/77839539-ded1f400-71a7-11ea-80b0-a8cfa13e9aaa.JPG)
 7. Setelah semuanya selesai semua, selanjutnya kita membuka Browser dengan menulis http://localhost:4200/ maka tampilannya 
    akan seperti di bawah ini.
+   ![7 1](https://user-images.githubusercontent.com/62318181/77839592-51db6a80-71a8-11ea-8adf-4cf854aa677e.JPG)
+
 
    
    
