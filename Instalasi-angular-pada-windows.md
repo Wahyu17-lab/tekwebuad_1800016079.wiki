@@ -10,7 +10,8 @@ Adapun langkah langkah instalasinya sebagai berikut:
    pada laptop/pc masing masing . dengan cara masuk ke cmd lalu masukkan ng --version.
 
      
-   ![p2](https://user-images.githubusercontent.com/62318181/77839246-43d81a80-71a5-11ea-9439-ca9bc33d9fe7.JPG)
-3. Jika setelah di cek belum ada , lakukan instalasi dengan cara masuk cmd kemudian masukkan perintah npm – install –g@angular/cli.
+   ![p1](https://user-images.githubusercontent.com/62318181/77839313-aaf5cf00-71a5-11ea-9549-c9e337a6beaf.JPG)
+3. Jika setelah di cek belum ada , lakukan instalasi dengan cara masuk cmd kemudian masukkan perintah 
+   npm – install –g@angular/cli.
 
 
