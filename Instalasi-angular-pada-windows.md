@@ -29,6 +29,7 @@ Adapun langkah langkah instalasinya sebagai berikut:
    berikut:
    ![88](https://user-images.githubusercontent.com/62318181/77845523-bf53bf00-71d9-11ea-9b14-13f50470d57d.JPG)
 9. setelah itu kita cek dirpepository kita
+   ![99](https://user-images.githubusercontent.com/62318181/77845583-38531680-71da-11ea-8405-4fb90dbc6ec3.JPG)
    
 
 
