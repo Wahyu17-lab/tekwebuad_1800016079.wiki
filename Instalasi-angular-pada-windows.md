@@ -5,4 +5,6 @@ Angular-CLI merupakan generator untuk project Angular 2 dan 4 (serta versi diata
 Adapun langkah langkah instalasinya sebagai berikut:
 1. Buatlah terlebih dahulu file dengan ekstensi .html dengan nama "halaman-utama.html" yang berisi:
    ![halaman utama](https://user-images.githubusercontent.com/62318181/77839084-045cfe80-71a4-11ea-8426-b583392e2c20.JPG)
+   
+2. 
 
