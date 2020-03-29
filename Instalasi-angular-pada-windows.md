@@ -6,5 +6,6 @@ Adapun langkah langkah instalasinya sebagai berikut:
 1. Buatlah terlebih dahulu file dengan ekstensi .html dengan nama "halaman-utama.html" yang berisi:
    ![halaman utama](https://user-images.githubusercontent.com/62318181/77839084-045cfe80-71a4-11ea-8426-b583392e2c20.JPG)
    ![13](https://user-images.githubusercontent.com/62318181/77839140-5ef65a80-71a4-11ea-8cac-bc311a524246.JPG)
-2. 
+2. Sebelum melakukan instalasi angular alangkah lebih baik kita cek terlebih dahulu apakah angular sudah ada atau belum 
+   pada laptop/pc masing masing . dengan cara masuk ke cmd lalu masukkan ng --version.
 
