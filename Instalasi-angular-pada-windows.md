@@ -9,3 +9,7 @@ Adapun langkah langkah instalasinya sebagai berikut:
 2. Sebelum melakukan instalasi angular alangkah lebih baik kita cek terlebih dahulu apakah angular sudah ada atau belum 
    pada laptop/pc masing masing . dengan cara masuk ke cmd lalu masukkan ng --version.
 
+     
+   ![p2](https://user-images.githubusercontent.com/62318181/77839246-43d81a80-71a5-11ea-9439-ca9bc33d9fe7.JPG)
+
+
