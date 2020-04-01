@@ -37,3 +37,7 @@ Adapun langkah langkah yang dilakukan sebagai berikut :
 
 10. kemudian setelah selesai , update file projek kalian yang di repository dengan cara di bawah ini:
     ![prak 3 j](https://user-images.githubusercontent.com/62318181/78134700-c03f5780-744a-11ea-83d6-27f7e904b52e.JPG)
+
+11. setelah berhasil maka hasilnya akan seperti dibawah ini : 
+    ![prak 3 k](https://user-images.githubusercontent.com/62318181/78134816-ed8c0580-744a-11ea-8a33-80ecf320d5ca.JPG)
+
