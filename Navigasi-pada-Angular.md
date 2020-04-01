@@ -36,4 +36,4 @@ Adapun langkah langkah yang dilakukan sebagai berikut :
    ![praktikum 3i](https://user-images.githubusercontent.com/62318181/78129575-047a2a00-7442-11ea-9c5c-b62e29791c0c.JPG)
 
 10. kemudian setelah selesai , update file projek kalian yang di repository dengan cara di bawah ini:
-   
+    ![prak 3 j](https://user-images.githubusercontent.com/62318181/78134700-c03f5780-744a-11ea-83d6-27f7e904b52e.JPG)
