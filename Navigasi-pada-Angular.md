@@ -32,4 +32,5 @@ Adapun langkah langkah yang dilakukan sebagai berikut :
 8. Kemudian setelah semua selesai , masuk cmd lalu cari posisi file projek kemudian masukkan perintah (ng serve).
    ![prak 3 i](https://user-images.githubusercontent.com/62318181/78129325-9d5c7580-7441-11ea-94a5-8b52f6c6fb0a.JPG)
 
-9. 
+9. Kemudian open new tab pada browser lalu search localhost: 4200 untuk melihat hasil terbaru projek yang kita buat 👍 
+   ![praktikum 3i](https://user-images.githubusercontent.com/62318181/78129575-047a2a00-7442-11ea-9c5c-b62e29791c0c.JPG)
